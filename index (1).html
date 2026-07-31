@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mountain Encyclopedia</title>
+</head>
+<style>
+   body {
+            margin: 0; 
+            padding: 0;
+        }
+
+        /* Banner ka Main Code */
+        .himalaya-banner {
+           
+            background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1544735716-392fe2489ffa?auto=format&fit=crop&w=1920&q=80');
+            
+            background-size: cover;
+            background-position: center;
+            height: 100vh; /* Poori screen height lega */
+            
+            /* Text ko ekdum beech mein laane ke liye */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .himalaya-banner h1 {
+            font-size: 5rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8); /* Text padhne me aasan hoga */
+        }
+
+        .himalaya-banner p {
+            font-size: 1.8rem;
+            margin-top: 10px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+        }
+         .header-page{
+          background-color:black;
+          paddding: 15px 30px;
+         }
+          h2{
+            text-align: center;
+            color:gold;
+            font-style:italic;
+            font-style:Bold;
+            font-size: 40px;
+          }
+           p{
+            text-align: center;
+            font-style:italic;
+            font-size: 35px;
+           }
+           h3{
+            text-align:center;
+            font-style: italic;
+           }
+          .k2-section {
+            /* Wikipedia ki original K2 photo link ke saath dark overlay */
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://upload.wikimedia.org/wikipedia/commons/1/12/K2_2006b.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh; 
+            
+           
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+            /* Text ka color WHITE */
+            color: white; 
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            line-height: 1.6;
+        }
+        .k2-section {
+            
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://upload.wikimedia.org/wikipedia/commons/1/12/K2_2006b.jpg');
+            background-size: cover;
+            background-position: center;
+            height: 100vh; 
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+            color: white; 
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 1.5rem;
+            max-width: 800px;
+            line-height: 1.6;
+        }
+         .kanchenjunga-section {
+          
+            background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCxXRDE6PprbarR_cEZyk-GmCIXzsH1-4kzOa0deGPKg&s=10');
+            
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            
+            
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+            
+            color: white; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4.5rem;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffd700; /* Golden color */
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+        }
+
+        .details-box {
+            max-width: 800px;
+            font-size: 1.3rem;
+            line-height: 1.6;
+            background: rgba(255, 255, 255, 0.1); /* Glass effect */
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+        }
+
+        .details-box p {
+            margin: 10px 0;
+        }
+         .nandadevi-section {
+          
+            background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgmq-eN11-pVwwAJ2QyS8BEeRQp8bU5IopanEQMNCFqA&s=10');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            
+            /* Center the content */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+            /* Pure White Text */
+            color: white; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4.5rem;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffd700; /* Golden subtitle */
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+        }
+
+        .details-box {
+            max-width: 800px;
+            font-size: 1.3rem;
+            line-height: 1.6;
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+        }
+
+        .details-box p {
+            margin: 10px 0;
+        }
+         .kailash-section {
+           
+            background-image: linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdfS_iXRL1wcyHV3xfOXwyTB69LQpiRWiapDianCITeQ&s=10');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            height: 100vh;
+            
+          
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            
+            /* Pure White Text */
+            color: white; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 4.5rem;
+            margin-bottom: 5px;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            text-shadow: 2px 2px 10px rgba(0,0,0,0.8);
+        }
+
+        .subtitle {
+            font-size: 1.8rem;
+            color: #ffd700; 
+            margin-bottom: 30px;
+            text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+        }
+
+        .details-box {
+            max-width: 800px;
+            font-size: 1.3rem;
+            line-height: 1.6;
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 30px;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(4px);
+        }
+
+        .details-box p {
+            margin: 10px 0;
+        }
+       
+        .closing-tab {
+            background-color: #0d0d0d; /* Ekdum dark aur sleek background */
+            color: #ffffff;
+            text-align: center;
+            padding: 50px 20px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border-top: 2px solid #ffd700; /* Upar ek patli golden line premium look ke liye */
+        }
+
+        .closing-tab h2 {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+            color: #ffd700;
+        }
+
+        .closing-tab p {
+            font-size: 1.2rem;
+            color: #b3b3b3; 
+            margin-bottom: 20px;
+        }
+
+      
+        .closing-tab .divider {
+            width: 50px;
+            height: 3px;
+            background-color: #00d2ff;
+            margin: 20px auto;
+            border-radius: 5px;
+        }
+
+        .closing-tab .credits {
+            font-size: 1rem;
+            color: #808080;
+            margin-top: 10px;
+        }
+
+        .closing-tab .credits strong {
+            color: #ffffff;
+            letter-spacing: 1px;
+        }
+
+</style>
+<body>
+
+    <div class="himalaya-banner">
+        <h1>The Himalayas</h1>
+        <p>The Abode of Snow<br>by--Dhruv Gaur</p>
+    </div>
+        <div class="info-page">
+          <h2>
+            <u>What is Himalayas Range</u>
+          </h2>
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMHg605_CABl3AOFL3amfdovvpESRZ0-33nrkybdlxMg&s=10">
+          <p>
+            The Himalayas are a giant mountain system in Asia that separate the plains of India from the Tibetan Plateau.<br>The name means "abode of snow" in the old Sanskrit language.<br>This range contains the highest peaks on Earth, including Mount Everest</b>
+          </p>
+           <table border='1'>
+            <tr>
+              <th>Location and Size</th><th>Country</th><th>Fact's</th>
+            </tr>
+               <tr>
+                <th>Asia, They run for about 2,500 kilometers (1,550 miles)</th><th>India,Nepal,Tibet,Pakistan,Bhutan</th><th>The Himalayas are the highest mountain<br>range in the world,</th>
+               </tr>
+                 <tr>
+                  <th>
+                    <u></u>Name Meaning</u><br>The word Himalaya means<br>"home of snow" in the old Sanskrit language</th><th>Massive Ice Store They contain about 15,000 glaciers,<br>making them the third-largest body of<br>ice and snow in the world after the Arctic and Antarctica<br></th><th>Growing Mountains<br>The range formed around 50 to 70 million years ago when land plates crashed together,<br>and the peaks still grow a tiny bit taller every year</th>
+                 </tr>
+           </table>
+                <h2>
+                  <u>Mount. Everest</u>
+                </h2>
+                <img src="https://data.tibettravel.org/assets/images/everest/mount-everest-in-summer-480.jpg" width=600, length="700"><h3><u>Image of Mount. Everest</u></h3>
+                  <p>Mount Everest is the highest mountain on Earth,<br> standing at an official elevation of 8,848.86 meters (29,031.7 feet).<br>It is located in the Himalayas on the border between Nepal and the Tibet Autonomous Region of China.</p>
+                  <h3>
+                    <u>
+                      Key Fact's
+                    </u>
+                  </h3>
+                  <table border='2'>
+                    <tr>
+                      <th>Local Names:<br>Known as Sagarmatha ("Peak of Heaven")<br>in Nepal and Qomolangma<br>("Goddess Mother of the World") in Tibet.</th><th>Naming:<br>Named in 1865 after Sir George Everest,<br>the British Surveyor General of India.</th><th>First Ascent:<br>Successfully summited on May 29, 1953,<br>by Sir Edmund Hillary and Tenzing Norgay.</th>
+                    </tr>
+                  </table>
+                  <h2>
+                    <u>Climbing and Expeditions</u>
+                    </h2>
+                    <ul>
+                      <li>The Death Zone: Above 8,000 meters, the oxygen level is extremely low,<br>making it very hard for the human body to function.</li>
+                      <li>Routes: The two main climbing paths are the Southeast Ridge from<br>Nepal and the North Ridge from Tibet.</li>
+                      <li>Sherpa Guides: Local Sherpa people provide vital support,<br>scaling the mountain alongside climbers and fixing ropes and ladders</li>
+                      </ul>  
+                    <h2>
+                      <u>Do you know about them too?</u>
+                    </h2>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV7pFtsb2XJ99omGeW38qCvkLlhlGHXqDLC6A9RB8Dsw&s=10">
+                     <h3>Image of Sir Edmund Hillary and Tenzing Norgay.</h3>
+                     <p>Sir Edmund Hillary and Tenzing Norgay were the first people<br>confirmed to reach the summit of Mount Everest on May 29, 1953</p>
+
+                      <h3>
+                        <u>Expedition Details.</u>
+                      </h3><br>
+                      <ul>
+                        <li>Date: May 29, 1953 at 11:30 a.m.</li><br>
+                        <li>Climbers: Edmund Hillary (New Zealand) and Tenzing Norgay (Nepali-Tibetan Sherpa).</li><br>
+                        <li>Expedition: Ninth British expedition to Everest, led by Colonel John Hunt.</li><br>
+                        <li>Elevation: Reached 29,035 feet (8,849 meters), the highest point on Earth.</li><br>
+                      </ul>
+                   <h3>
+                    <u>what do you know frist Indian climbing Mount.Everest?</u>
+                    </h3> <br>
+                    <p>The first Indian to climb Mount Everest was Avtar Singh Cheema,<br>alongside Nawang Gombu</p>
+                     <h3>Expedition Details</h3><br>
+                  
+                    <ul>
+                     <li>Date:May 20, 1965 (Avtar Singh Cheema) and May 1, 1963 (Nawang Gombu,<br>who held Indian citizenship and summited earlier with an American expedition).</li><br>
+                     <li>Team: Part of the historic 1965 Indian Everest Expedition led by Captain M.S. Kohli.</li><br>
+                     <li>Milestone: Made India the fourth nation to put individuals on the summit of Mount Everest</li>
+                    </ul>
+                        <h2>What do you know Frist Women climb Everest?</h2>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTZ_GvAy-WH3FaVlpvutX3VjBR_WF2vY2HlNihkR5JAQ&s=10">
+                        <h3>Image of Junko Tabei,</h3><br>
+                        <p>The first woman to climb Mount Everest was Japanese mountaineer Junko Tabei,<br> who reached the summit on May 16, 1975</p><br>
+                          <h3>
+                            <u>Key Fact's</u>
+                          </h3>
+                           <ul>
+                            <li>Date: May 16, 1975</li><br>
+                            <li>Team: Led a 15-woman Japanese Women's Everest Expedition</li><br>
+                            <li>Milestone: Survived an avalanche at 6,300 meters<br>just days before her final ascent</li><br>
+
+                           </ul>
+                              <div class="k2-section">
+        <h1>K2 (Godwin-Austen)</h1>
+        <p>The Savage Mountain — Duniya Ka Doosra Sabse Uncha Pahad.</p>
+        <p><strong>First Climb:</strong> 1954 mein Achille Compagnoni aur Lino Lacedelli ne pehli baar chadhayi ki.</p>
+        <p><strong>Fact:</strong> Yahan chadhna Everest se bhi zyada khatarnak hai.</p>
+    </div>
+        <div class="kanchenjunga-section">
+        <h1>Kanchenjunga</h1>
+        <p class="subtitle">The Third Highest Mountain in the World</p>
+        
+        <div class="details-box">
+            <p><strong>Elevation & Location:</strong> Standing at 8,586 meters (28,169 ft), it is located on the border of Sikkim (India) and Nepal.</p>
+            <p><strong>First Ascent:</strong> Climbed for the first time on May 25, 1955, by British climbers Joe Brown and George Band.</p>
+            <p><strong>Sacred Tradition:</strong> Out of immense respect for the local Sikkimese beliefs, every successful expedition stops just a few feet short of the actual summit, keeping the sacred peak permanently untrodden.</p>
+        </div>
+    </div> 
+        <div class="nandadevi-section">
+        <h1>Nanda Devi</h1>
+        <p class="subtitle">The Sacred Bliss-Giving Goddess</p>
+        
+        <div class="details-box">
+            <p><strong>Elevation & Status:</strong> Standing tall at 7,816 meters (25,643 ft), it is the second-highest mountain in India and the highest located entirely within the country.</p>
+            <p><strong>First Ascent:</strong> It was successfully climbed for the first time on August 29, 1936, by British-American climbers Noel Odell and Bill Tilman.</p>
+            <p><strong>The Closed Sanctuary:</strong> To protect its fragile ecosystem and due to its deep religious significance, the Nanda Devi Sanctuary has been closed to both locals and foreign climbers since 1982, making it a mysterious and untouched paradise.</p>
+        </div>
+    </div>
+</div>
+      <div class="kailash-section">
+        <h1>Mount Kailash</h1>
+        <p class="subtitle">The Unclimbed Sacred Peak</p>
+        
+        <div class="details-box">
+            <p><strong>Elevation & Location:</strong> Standing at 6,638 meters (21,778 ft), it is located in the remote Transhimalaya region of Tibet, China.</p>
+            <p><strong>Spiritual Significance:</strong> It is considered profoundly sacred in four religions—Hinduism, Buddhism, Jainism, and Bon. In Hinduism, it is revered as the eternal abode of Lord Shiva.</p>
+            <p><strong>The Ultimate Mystery:</strong> Despite being significantly shorter than Mount Everest, Mount Kailash remains completely unclimbed. Out of deep respect for its religious sanctity, climbing the peak is strictly prohibited.</p>
+        </div>
+    </div>
+       <div class="closing-tab">
+        <h2>⛰️ Expedition Completed</h2>
+        <p>Thank you for exploring the Himalayan & Global Giant Encyclopedia.</p>
+        <div class="divider"></div>
+        <p class="credits">Designed & Developed with ❤️ by <strong>[Dhruv Gaur]</strong></p>
+    </div>
+</body>
+</html>
