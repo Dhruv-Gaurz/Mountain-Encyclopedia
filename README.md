@@ -1,47 +1,123 @@
-# Mountain-Encyclopedia
-A visually immersive single-page web encyclopedia exploring the world's most iconic and majestic mountains, built with HTML &amp; CSS. ⛰️
-   # ⛰️ Mountain Encyclopedia
+# 🏔️ Mountain Encyclopedia
 
-An elegant and visually immersive single-page web application that explores some of the most iconic, majestic, and mysterious mountains in the world. 
+A visually rich and informative web project that showcases some of the world's most iconic mountains, including the Himalayas, Mount Everest, K2, Kanchenjunga, Nanda Devi, and Mount Kailash.
 
----
-
-## 🚀 Project Overview
-
-This project serves as a digital mini-encyclopedia, providing key facts, historical details, and climbing records of famous peaks. It features a modern, clean UI with full-screen background imagery and glassmorphism effects for a premium reading experience.
-
-**Featured Mountains:**
-* 🏔️ **Mount Everest** (The Highest Peak on Earth)
-* 🧗 **K2 / Godwin-Austen** (The Savage Mountain)
-* 🌅 **Kanchenjunga** (The Sacred Third Highest Peak)
-* 🛕 **Nanda Devi** (The Bliss-Giving Goddess)
-* ❄️ **Mount Kailash** (The Unclimbed Mystery)
+The project combines educational content with attractive full-screen background images and modern CSS styling to provide an engaging learning experience.
 
 ---
 
-## 🛠️ Tech Stack
+## 🌟 Features
 
-* **HTML5:** Semantic structuring of the webpage, tables, and lists.
-* **CSS3:** Styling, flexbox layouts, linear gradients, and glassmorphism (backdrop-filter) UI components.
+* 🏔️ Introduction to the Himalayan Mountain Range
+* 📚 Detailed information about Mount Everest
+* 👨‍🦯 History of the first Everest summit expedition
+* 🇮🇳 Information about the first Indian Everest climber
+* 👩 First woman to climb Mount Everest
+* ⛰️ Dedicated sections for:
+
+  * K2
+  * Kanchenjunga
+  * Nanda Devi
+  * Mount Kailash
+* 🎨 Full-screen hero banners with image overlays
+* 📱 Responsive layout using HTML & CSS
+* 📊 Informative tables and structured content
 
 ---
 
-## ✨ Key Features
+## 🛠️ Technologies Used
 
-* **Single-Page Layout:** Smooth continuous scrolling through different sections.
-* **CSS Overlays:** Beautiful linear-gradient overlays on background images to enhance text readability.
-* **Glassmorphism UI:** Translucent detail boxes that give a modern, frosted-glass look.
-* **Zero Dependencies:** Pure frontend project built completely from scratch without external frameworks.
+* HTML5
+* CSS3
 
 ---
 
-## 💻 How to Run Locally
+## 📂 Project Structure
 
-1. Clone this repository to your local machine:
-   ```bash
-   git clone [https://github.com/Dhruv-Gaurz/Mountain-Encyclopedia.git](https://github.com/Dhruv-Gaurz/Mountain-Encyclopedia.git)
+```text
+Mountain-Encyclopedia/
+│
+├── .gitignore
+├── index.html
+├── LICENSE
+└── README.md
+```
 
+---
 
-   👨‍💻 Author
-Designed & Developed with ❤️ by Dhruv Gaur.
-Feel free to star ⭐ this repository if you liked the project!
+## 🚀 Getting Started
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/your-username/Mountain-Encyclopedia.git
+```
+
+2. Open the project folder.
+
+3. Run the project by opening:
+
+```text
+index.html
+```
+
+in your web browser.
+
+---
+
+## 📸 Preview
+
+### Homepage Banner
+
+* Beautiful Himalayan hero section
+* Full-screen background image
+* Centered title and subtitle
+
+### Mountain Sections
+
+* Mount Everest
+* K2 (The Savage Mountain)
+* Kanchenjunga
+* Nanda Devi
+* Mount Kailash
+
+Each section contains facts, history, and interesting information.
+
+---
+
+## 🎯 Learning Objectives
+
+This project was created to practice:
+
+* HTML Page Structure
+* CSS Styling
+* Background Images
+* Flexbox Layout
+* Responsive Design Basics
+* Educational Content Presentation
+
+---
+
+## 🔮 Future Improvements
+
+* Add navigation bar
+* Add smooth scrolling
+* Improve mobile responsiveness
+* Add image gallery
+* Add dark/light theme toggle
+* Convert into a multi-page website
+* Add JavaScript interactivity
+
+---
+
+## 👨‍💻 Author
+
+**Dhruv Gaur**
+
+Designed and developed with ❤️ as an educational web project.
+
+---
+
+## 📄 License
+
+This project is open-source and available under the MIT License.
