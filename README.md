@@ -1,4 +1,4 @@
-# 🏔️ Mountain Encyclopedia
+# 🏔️ Mountain Encyclopedia  
 
 A visually rich and informative web project that showcases some of the world's most iconic mountains, including the Himalayas, Mount Everest, K2, Kanchenjunga, Nanda Devi, and Mount Kailash.
 
